@@ -15,6 +15,8 @@ The lab simulates a real-world SOC environment with endpoint monitoring, threat 
 
 ## Architecture
 
+[Detailed architecture and data flow](Architecture/README.md)
+
 ```
 +---------------------------------------------------------------+
 |                        VirtualBox Host                        |
@@ -49,10 +51,14 @@ The lab simulates a real-world SOC environment with endpoint monitoring, threat 
 | Windows 11 Agent               | ✅ Active   | Successfully enrolled and reporting              |
 | Sysmon Integration             | ✅ Working  | Advanced process & network telemetry             |
 | File Integrity Monitoring (FIM)| ✅ Working  | Real-time monitoring of Desktop & critical paths |
-| Vulnerability Detection        | ✅ Working  | 600+ vulnerabilities detected (including Critical & High) |
+| Vulnerability Detection        | ✅ Working  | 616 findings in the captured inventory (including 9 Critical) |
 | Security Configuration Assessment (SCA) | ✅ Working | CIS Benchmark for Windows 11                     |
 
 ---
+
+## Investigation and remediation
+
+[Prioritization and evidence checklist](Documentation/README.md). Findings are an inventory snapshot, not proof of exploitation or completed remediation. See the [evidence index](Screenshots/README.md).
 
 ## Technologies Used
 
@@ -114,10 +120,12 @@ The lab simulates a real-world SOC environment with endpoint monitoring, threat 
 
 ---
 
+Related project: [Hypothesis-Driven Threat Hunting](https://github.com/Usman-543/hypothesis-driven-threat-hunting).
+
 ## Author
 
 **Usman Shaikh**  
-Blue Team | SOC Analyst Aspirant  
+Cybersecurity graduate | SOC Analyst L1 candidate  
 GitHub: [Usman-543](https://github.com/Usman-543)
 
 ---
